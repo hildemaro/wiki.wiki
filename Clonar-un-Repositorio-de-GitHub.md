@@ -13,24 +13,24 @@ GitHub es una plataforma de alojamiento de código que utiliza Git para el contr
 1. Ingresa a [GitHub](https://github.com).
 2. Utiliza la barra de búsqueda para encontrar el repositorio que deseas clonar.
 
-    ![Encontrar Repositorio](attachment:file-1Rlx1CsxDRQyyVALVQZc7Mv3.png)
+![image](https://github.com/hildemaro/wiki/assets/33301805/cfef23d8-f841-4f08-a15a-79950d6d4b73)
+
 
 ### Paso 2: Copiar la URL del Repositorio
 1. En la página del repositorio, localiza el botón "Clone or download".
 2. Haz clic en el botón y copia la URL proporcionada.
 
-    ![Copiar URL](attachment:file-J5GcvVkeCmCV3qsgGYaJuRk8.png)
+![image](https://github.com/hildemaro/wiki/assets/33301805/f24a9bdd-aebb-4a89-bf90-71b8e4002d19)
 
 ### Paso 3: Abrir la Terminal o Línea de Comandos
 1. En tu computadora, abre la terminal (en macOS o Linux) o la línea de comandos (en Windows).
 
-    ![Abrir Terminal](attachment:file-aYqZ1kqgt3WJ0Gx3uVnRs46B.png)
 
 ### Paso 4: Clonar el Repositorio
 1. En la terminal, escribe `git clone`, seguido de la URL que copiaste en el paso 2.
 2. Presiona Enter para ejecutar el comando y comenzar el proceso de clonación.
 
-    ![Clonar Repositorio](attachment:file-3E4hGzx3bNrmEEG7myqNDsqf.png)
+![image](https://github.com/hildemaro/wiki/assets/33301805/896f8e99-b9bc-4307-a854-3f09e65131ee)
 
 ### Paso 5: Verificar la Clonación
 1. Una vez finalizado el proceso, verifica que el repositorio se haya clonado correctamente revisando los archivos en la carpeta local.
